@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Grid with Dynamic Colors</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: sans-serif;
+      background: #f2f2f2;
+      padding: 40px;
+    }
+
+    .grid-container {
+      display: grid;
+      gap: 20px;
+    }
+
+    .card {
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      transition: 0.3s ease;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+
+    /* 👇 Default: 3 ustun — moviy rang */
+    @media (min-width: 901px) {
+      .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .card {
+        background: linear-gradient(135deg, #36d1dc, #5b86e5); /* ko'k */
+      }
+    }
+
+    /* 👇 2 ustun — yashil rang */
+    @media (min-width: 601px) and (max-width: 900px) {
+      .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .card {
+        background: linear-gradient(135deg, #11998e, #38ef7d); /* yashil */
+      }
+    }
+
+    /* 👇 1 ustun — pushti rang */
+    @media (max-width: 600px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        background: linear-gradient(135deg, #fc6076, #ff9a44); /* pushti-to'q sariq */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid-container">
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    <div class="card">
+      <h3>card</h3>
+    </div>
+    
+  </div>
+
+</body>
+</html>
